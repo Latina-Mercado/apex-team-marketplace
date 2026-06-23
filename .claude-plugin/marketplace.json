@@ -1,0 +1,14 @@
+{
+  "name": "apex-team-marketplace",
+  "owner": {
+    "name": "James"
+  },
+  "description": "James's APEX team — 23 specialist AI agents fronted by Jarvis, with a source-verification and QA sign-off gate.",
+  "plugins": [
+    {
+      "name": "apex-team",
+      "source": "./plugins/apex-team",
+      "description": "Say 'Hey Jarvis' to engage a 23-agent team (research, build, design, money, trades) with a verification gate."
+    }
+  ]
+}

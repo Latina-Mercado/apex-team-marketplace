@@ -1,0 +1,17 @@
+{
+  "name": "apex-team",
+  "version": "0.11.2",
+  "description": "A self-coordinating team of 23 specialist AI agents fronted by 'Jarvis' \u2014 say 'Hey Jarvis' to engage the whole team. Every deliverable passes a source-verification and legal/QA sign-off gate before release.",
+  "author": {
+    "name": "James"
+  },
+  "keywords": [
+    "agents",
+    "orchestration",
+    "verification",
+    "research",
+    "legal",
+    "quality-control"
+  ],
+  "license": "MIT"
+}
